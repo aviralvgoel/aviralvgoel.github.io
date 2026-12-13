@@ -64,7 +64,11 @@ def project_card(project):
 
 
 def home():
-    bio = f'''<p class="bio">I am a dual-degree student in Electrical Engineering at <strong>IIT Bombay</strong>, with minors in Computer Science and AI & Data Science. My research with <strong>Prof. Sharayu Moharir</strong> and <strong>Prof. Pranay Sharma</strong> focuses on federated and online learning under delayed feedback. I am interested in when multiple clients improve learning despite communication delays and heterogeneous data. Previously, I worked on chip performance at <strong>Qualcomm</strong> and optical neuromorphic hardware at <strong>TU Braunschweig</strong>.</p>'''
+    bio = f'''<p class="bio">I am a dual-degree student in Electrical Engineering at <strong>IIT Bombay</strong>, with minors in Computer Science and AI & Data Science. My research with
+<a href="https://sites.google.com/view/sharayu-homepage/home"><strong>Prof. Sharayu Moharir</strong></a>
+and
+<a href="https://sites.google.com/view/pranay-sharma"><strong>Prof. Pranay Sharma</strong></a>
+focuses on federated and online learning under delayed feedback. I am interested in when multiple clients improve learning despite communication delays and heterogeneous data. Previously, I worked on chip performance at <strong>Qualcomm</strong> and optical neuromorphic hardware at <strong>TU Braunschweig</strong>.</p>'''
     news = "".join([
         news_row("Summer 2026", "Returned to <strong>Qualcomm</strong> for post-silicon performance analysis, matrix acceleration, and sparse ARMv9 SME workloads."),
         news_row("2025–present", "Researching <strong>federated online learning with delays</strong> with Prof. Sharayu Moharir and Prof. Pranay Sharma at IIT Bombay."),

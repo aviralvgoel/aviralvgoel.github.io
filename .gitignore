@@ -3,3 +3,7 @@ __pycache__/
 .sites-runtime/
 .openai/
 .sites-checkout/
+
+.DS_Store
+/aviral-photo-update.zip
+/aviral-photo-update/
