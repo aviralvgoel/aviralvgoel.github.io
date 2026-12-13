@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "federated-online-learning-delays",
+    "title": "Federated online learning with delays",
+    "eyebrow": "Ongoing research · IIT Bombay · 2025–present",
+    "summary": "Online optimization with asynchronous feedback from multiple clients: how should a server learn when gradients arrive late and in groups?",
+    "tags": ["Online learning", "Federated learning", "Optimization"],
+    "collaborators": "With Prof. Sharayu Moharir and Prof. Pranay Sharma",
+    "paragraphs": [
+      "I study federated online convex optimization when clients return gradients after different delays. Several gradients can reach the server in the same round, while other rounds have no new feedback. The analysis has to account for both cases.",
+      "My work develops algorithms and regret analyses that track average communication delay, client–server consensus error, stochastic gradient variance, and heterogeneous client objectives. A central question is when parallel clients improve learning despite delayed observations.",
+      "This research is ongoing. I will add a manuscript and experimental results here when they are ready to share."
+    ]
+  },
+  {
+    "slug": "federated-fine-tuning-non-iid",
+    "title": "Federated fine-tuning under non-IID data",
+    "eyebrow": "Research study · Social Physics Lab · 2026–present",
+    "summary": "A controlled comparison of FedAvg and FedProx on DistilBERT under client label skew.",
+    "tags": ["Federated learning", "NLP", "Empirical ML"],
+    "collaborators": "Social Physics Lab",
+    "paragraphs": [
+      "I studied how heterogeneous client data affects federated fine-tuning on the AG News classification task. Dirichlet label skew created different levels of non-IID data across clients, allowing a controlled comparison of FedAvg and FedProx.",
+      "In the reported experiment, FedProx reduced client drift by about 30% and reached 87.0% accuracy, compared with 83.8% for FedAvg under heterogeneous data. The comparison helped identify failure modes that matter when federated models leave idealized IID settings."
+    ]
+  },
+  {
+    "slug": "optical-neuromorphic-communication",
+    "title": "Communication for optical neuromorphic computing",
+    "eyebrow": "Research internship · TU Braunschweig · 2024",
+    "summary": "A faster communication path between a computer and a micro-LED neuromorphic computing setup.",
+    "tags": ["Embedded systems", "Neuromorphic computing", "Hardware"],
+    "collaborators": "Supervised by Prof. Andreas Waag",
+    "paragraphs": [
+      "At TU Braunschweig, I worked on transferring 16 × 16 MNIST patterns to an optical neuromorphic computing setup using a Raspberry Pi-based SPI interface.",
+      "The resulting hardware communication solution increased the refresh or transfer speed by 125× in the reported setup. The experience sharpened my interest in the connection between machine learning algorithms and the systems that run them."
+    ]
+  }
+]
