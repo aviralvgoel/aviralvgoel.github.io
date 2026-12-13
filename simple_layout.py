@@ -64,7 +64,7 @@ def project_card(project):
 
 
 def home():
-    bio = f'''<p class="bio">I am a dual-degree student in Electrical Engineering at <strong>IIT Bombay</strong>, with minors in Computer Science and AI & Data Science. My research with
+    bio = f'''<p class="bio">I am a dual-degree(B.Tech + M.Tech) student in Electrical Engineering at <strong>IIT Bombay</strong>, with minors in Computer Science and AI & Data Science. My research with
 <a href="https://sites.google.com/view/sharayu-homepage/home"><strong>Prof. Sharayu Moharir</strong></a>
 and
 <a href="https://sites.google.com/view/pranay-sharma"><strong>Prof. Pranay Sharma</strong></a>
