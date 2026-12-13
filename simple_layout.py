@@ -27,7 +27,7 @@ def header(active):
         f'<a href="{url}"{(" aria-current=" + chr(34) + "page" + chr(34)) if key == active else ""}>{label}</a>'
         for label, url, key in links
     )
-    return f'''<header class="profile"><div class="avatar" aria-hidden="true">AV</div>
+    return f'''<header class="profile"><div class="avatar"><img src="/assets/aviral-portrait.webp" alt="Aviral Vishesh Goel" width="118" height="118" decoding="async"></div>
       <div class="profile-text"><h1><a href="/">Aviral Vishesh Goel</a></h1>
       <p>Electrical Engineering · IIT Bombay</p>
       <nav aria-label="Site navigation"><a href="mailto:{EMAIL}">{EMAIL}</a>{navigation}</nav></div></header>'''

@@ -107,6 +107,7 @@ def build():
     (DIST / "assets").mkdir(parents=True)
     copy2(ROOT / "assets/style.css", DIST / "assets/style.css")
     copy2(ROOT / "assets" / CV_NAME, DIST / "assets" / CV_NAME)
+    copy2(ROOT / "assets/aviral-portrait.webp", DIST / "assets/aviral-portrait.webp")
     write("index.html", home())
     write("research/index.html", research_index())
     for project in PROJECTS:
