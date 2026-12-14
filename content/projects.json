@@ -2,19 +2,20 @@
   {
     "slug": "federated-online-learning-delays",
     "title": "Federated online learning with delays",
+    "report": {"label": "Master’s thesis", "file": "masters-thesis.pdf"},
     "eyebrow": "Ongoing research · IIT Bombay · 2025–present",
     "summary": "Online optimization with asynchronous feedback from multiple clients: how should a server learn when gradients arrive late and in groups?",
     "tags": ["Online learning", "Federated learning", "Optimization"],
     "collaborators": "With Prof. Sharayu Moharir and Prof. Pranay Sharma",
     "paragraphs": [
       "I study federated online convex optimization when clients return gradients after different delays. Several gradients can reach the server in the same round, while other rounds have no new feedback. The analysis has to account for both cases.",
-      "My work develops algorithms and regret analyses that track average communication delay, client–server consensus error, stochastic gradient variance, and heterogeneous client objectives. A central question is when parallel clients improve learning despite delayed observations.",
-      "This research is ongoing. I will add a manuscript and experimental results here when they are ready to share."
+      "My work develops algorithms and regret analyses that track average communication delay, client–server consensus error, stochastic gradient variance, and heterogeneous client objectives. A central question is when parallel clients improve learning despite delayed observations."
     ]
   },
   {
     "slug": "federated-fine-tuning-non-iid",
     "title": "Federated fine-tuning under non-IID data",
+    "report": {"label": "Federated fine-tuning report", "file": "federated-fine-tuning.pdf"},
     "eyebrow": "Research study · Social Physics Lab · 2026–present",
     "summary": "A controlled comparison of FedAvg and FedProx on DistilBERT under client label skew.",
     "tags": ["Federated learning", "NLP", "Empirical ML"],

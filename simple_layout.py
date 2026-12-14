@@ -65,10 +65,15 @@ def news_row(when, description):
 
 def project_card(project):
     paragraphs = "".join(f'<p>{e(paragraph)}</p>' for paragraph in project["paragraphs"])
+    report = project.get("report")
+    link = ""
+    if report:
+        link = (f' <a href="/assets/reports/{quote(report["file"])}" target="_blank" '
+                f'rel="noopener noreferrer">{e(report["label"])} (PDF)</a>')
     return f'''<article class="project-item"><div class="project-heading"><h4>{e(project['title'])}</h4>
       <span>{e(project['eyebrow'].split('·')[-1].strip())}</span></div>
       <p class="project-context">{e(project['collaborators'])}</p>
-      <p>{e(project['summary'])}</p>
+      <p>{e(project['summary'])}{link}</p>
       <details><summary>Details</summary><div class="project-details">{paragraphs}</div></details></article>'''
 
 

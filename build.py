@@ -113,6 +113,10 @@ def build():
     for file in notes.iterdir():
         if file.is_file() and file.suffix.lower() in {".pdf", ".zip"}:
             copy2(file, DIST / "assets/notes" / file.name)
+    (DIST / "assets/reports").mkdir()
+    for project in PROJECTS:
+        if "report" in project:
+            copy2(ROOT / "assets/reports" / project["report"]["file"], DIST / "assets/reports")
     write("index.html", home(posts))
     print(f"Built one page with {len(PROJECTS)} research projects, {len(posts)} blog posts, and 5 notes in {DIST}")
 
