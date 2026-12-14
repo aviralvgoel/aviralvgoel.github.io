@@ -114,9 +114,9 @@ def home(posts):
         <ul class="material-list">{materials}</ul></section>
       <section>{section_title('Education', 'education')}
         <div class="entry-heading"><h3>Indian Institute of Technology Bombay</h3><span>Expected May 2027</span></div>
-        <p>B.Tech + M.Tech in Electrical Engineering</p>
-        <p>Dual minors in Computer Science and AI & Data Science.</p>
-        <p>Grade: 9.07/10</p></section>
+        <p>B.Tech + M.Tech in Electrical Engineering <br> 
+        Dual minors in Computer Science and AI & Data Science <br> 
+        Grade: 9.07/10</p></section>
       <section>{section_title('CV', 'cv')}
         <p>Education, research, projects, teaching, and experience.</p>
         <p><a href="/assets/{CV_NAME}" target="_blank" rel="noopener noreferrer">View CV (PDF)</a> · <a href="/assets/{CV_NAME}" download>Download CV</a></p></section>'''
