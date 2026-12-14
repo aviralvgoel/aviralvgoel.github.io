@@ -98,7 +98,9 @@ focuses on federated and online learning under delayed feedback. I am interested
         <p class="skill-line"><strong>Systems:</strong> ARM performance analysis, embedded development, FPGA design</p></section>
       <section>{section_title('Education')}
         <div class="entry-heading"><h3>Indian Institute of Technology Bombay</h3><span>Expected May 2027</span></div>
-        <p>B.Tech + M.Tech in Electrical Engineering; dual minors in Computer Science and AI & Data Science.</p></section>
+        <p>B.Tech + M.Tech in Electrical Engineering</p>
+        <p>Dual minors in Computer Science and AI & Data Science.</p>
+        <p>Grade: 9.07/10</p></section>
       <section>{section_title('Writing')}<p>I plan to share research notes and essays on the <a href="/blog/">blog</a>.</p></section>'''
     return page("Home", "Aviral Vishesh Goel — research, projects, experience, writing, and CV.", "home", body)
 
