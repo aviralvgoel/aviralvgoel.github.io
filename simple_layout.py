@@ -32,7 +32,7 @@ def header():
     links = [
         ("Home", "#top"),
         ("Research", "#research"),
-        ("Blog", "#blog"),
+        # ("Blog", "#blog"),
         ("Notes", "#notes"),
         ("CV", "#cv"),
     ]
@@ -94,7 +94,7 @@ def home(posts):
     ])
     learning = "".join(project_card(project) for project in PROJECTS[:2])
     systems = "".join(project_card(project) for project in PROJECTS[2:])
-    writing = "".join(blog_post(post) for post in posts) if posts else '<p class="muted">Posts coming soon.</p>'
+    # writing = "".join(blog_post(post) for post in posts) if posts else '<p class="muted">Posts coming soon.</p>'
     materials = "".join(material_item(*item) for item in MATERIALS)
     body = f'''{bio}
       <section>{section_title('News', 'news')}<div class="news-list">{news}</div></section>
@@ -109,7 +109,7 @@ def home(posts):
         <div class="plain-row"><strong>EE601 · Statistical Signal Processing</strong><span>Fall 2026</span></div>
         <div class="plain-row"><strong>EE229 · Signal Processing</strong><span>Fall 2025</span></div>
         <div class="plain-row"><strong>MA105 · Calculus</strong><span>Fall 2023</span></div></section>
-      <section>{section_title('Blog', 'blog')}{writing}</section>
+      
       <section>{section_title('Notes & Presentations', 'notes')}
         <ul class="material-list">{materials}</ul></section>
       <section>{section_title('Education', 'education')}
