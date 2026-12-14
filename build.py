@@ -24,7 +24,7 @@ def inline(text):
     value = re.sub(r"`([^`]+)`", r"<code>\1</code>", value)
     def link(match):
         label, url = match.group(1), match.group(2)
-        if not (url.startswith("https://") or url.startswith("http://")):
+        if not (url.startswith(("https://", "http://")) or (url.startswith("/") and not url.startswith("//"))):
             return match.group(0)
         return f'<a href="{e(url)}" rel="noopener noreferrer">{label}</a>'
     return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", link, value)
@@ -108,6 +108,12 @@ def build():
     copy2(ROOT / "assets/style.css", DIST / "assets/style.css")
     copy2(ROOT / "assets" / CV_NAME, DIST / "assets" / CV_NAME)
     copy2(ROOT / "assets/aviral-portrait.webp", DIST / "assets/aviral-portrait.webp")
+    blog_assets = ROOT / "assets/blog"
+    if blog_assets.exists():
+        (DIST / "assets/blog").mkdir(parents=True, exist_ok=True)
+        for asset in blog_assets.iterdir():
+            if asset.is_file() and asset.suffix.lower() in {".pdf", ".zip"}:
+                copy2(asset, DIST / "assets/blog" / asset.name)
     write("index.html", home())
     write("research/index.html", research_index())
     for project in PROJECTS:
