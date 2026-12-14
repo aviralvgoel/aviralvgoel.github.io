@@ -73,7 +73,8 @@ focuses on federated and online learning under delayed feedback. I am interested
         news_row("Summer 2026", "Returned to <strong>Qualcomm</strong> for post-silicon performance analysis, matrix acceleration, and sparse ARMv9 SME workloads."),
         news_row("2025–present", "Researching <strong>federated online learning with delays</strong> with Prof. Sharayu Moharir and Prof. Pranay Sharma at IIT Bombay."),
         news_row("Jun 2025", "Won first place at Qualcomm’s <strong>HaQathon</strong> for an on-device driver emotion and drowsiness detection system."),
-        news_row("Summer 2024", "Research intern at <strong>TU Braunschweig</strong>, developing a faster communication interface for optical neuromorphic computing."),
+        news_row("Summer 2025", "Interned at <strong>Qualcomm</strong> on CPUSS performance and power, benchmarking ARM SoCs"),
+        news_row("Summer 2024", "Selected for a research intern at <strong>TU Braunschweig</strong>(Germany), developing a faster communication interface for optical neuromorphic computing."),
     ])
     learning = "".join(project_card(project) for project in PROJECTS[:2])
     systems = project_card(PROJECTS[2])
