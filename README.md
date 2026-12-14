@@ -1,27 +1,13 @@
-# Aviral Vishesh Goel — personal website
+# Aviral Vishesh Goel — personal site
 
-A small static portfolio with research projects, blog posts, and a CV. It builds with Python's standard library, without package installation.
+This one-page site is generated with Python's standard library. Run `python3 build.py` to refresh `dist/`. The top navigation jumps to sections on the homepage.
 
-## Run locally
+## Updating content
 
-```sh
-python3 build.py
-python3 -m http.server 8000 --directory dist
-```
+- **Research:** edit `content/projects.json`. Each object creates an expandable project on the homepage. Keep each `slug` unique.
+- **Blog:** copy `content/posts/_template.md` to a new Markdown file, fill its title, date, summary, and body, then rebuild. Posts expand inline on the homepage. Filenames beginning with `_` are not published.
+- **Notes & presentations:** replace or add PDFs and ZIP files in `assets/notes/`, and update `MATERIALS` in `simple_layout.py` for their homepage labels.
+- **CV:** replace `assets/Aviral_Vishesh_Goel_CV.pdf` with your latest PDF and rebuild.
+- **Other copy:** update the page text in `simple_layout.py`; colors and layout live in `assets/style.css`.
 
-Open `http://localhost:8000`.
-
-## Update content
-
-- **Research:** edit `content/projects.json`. Each object creates a detail page and a card on the research index. Keep each `slug` unique.
-- **Blog:** copy `content/posts/_template.md` to a new Markdown file, add the title, date, summary, and body, then rebuild. Files beginning with `_` are not published.
-- **CV:** replace `assets/Aviral_Vishesh_Goel_CV.pdf` with the latest PDF and rebuild.
-- **Page copy and layout:** edit `simple_layout.py` and `assets/style.css`.
-
-`dist/` contains the generated website. Run `python3 build.py` after every source change.
-
-## Privacy
-
-The CV includes a phone number. Review its contents before making this repository or a deployment public.
-
-The original ChatGPT Site has its own deployment configuration. This repository is a portable copy of the website source and generated files.
+The published site currently uses a private audience. The CV contains the phone number supplied in the source PDF; check it before making the site public.

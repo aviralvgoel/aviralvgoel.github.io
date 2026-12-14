@@ -28,6 +28,7 @@ p { margin: 0 0 .85rem; }
 main { font-size: 1rem; line-height: 1.6; }
 main p { line-height: 1.63; }
 .bio { margin: 0 0 34px; }
+.muted { color: #777d84; }
 section { margin-top: 33px; }
 .section-title { font: 700 1.3rem/1.3 Georgia, 'Times New Roman', serif; color: #222; margin: 0 0 15px; padding-bottom: 8px; border-bottom: 2px solid #34383e; scroll-margin-top: 20px; }
 h3 { font: 700 1.06rem/1.35 Georgia, 'Times New Roman', serif; color: #2c3035; margin: 24px 0 12px; }
@@ -67,6 +68,13 @@ h4 { font: 700 1rem/1.35 Arial, Helvetica, sans-serif; color: #282c31; margin: 0
 .post-item { padding: 8px 0 16px; border-bottom: 1px solid #e2e4e6; }
 .post-item h3 { margin: 0; font-family: Arial, Helvetica, sans-serif; }
 .post-item p { margin: 8px 0 0; }
+.post-item details { margin-top: 8px; }
+.post-item summary { color: #2d6096; cursor: pointer; }
+.post-item .prose { padding: 10px 0 0; }
+.material-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid #e2e4e6; }
+.material-item { padding: 10px 0 9px; border-bottom: 1px solid #e2e4e6; }
+.material-item a { font-weight: 600; }
+.material-item p { color: #777d84; font-size: .88rem; margin: 2px 0 0; }
 .prose h2 { font: 700 1.25rem Georgia, serif; margin: 28px 0 10px; }
 .prose h3 { font: 700 1.08rem Georgia, serif; margin: 22px 0 8px; }
 .prose li { margin-bottom: 4px; }
@@ -84,7 +92,7 @@ footer { border-top: 1px solid #e2e4e6; margin-top: 48px; padding-top: 17px; col
   .profile h1 { font-size: 1.55rem; margin: 0 0 6px; }
   .profile p { font-size: .91rem; margin-bottom: 7px; }
   .profile nav { gap: 5px 12px; font-size: .89rem; }
-  .profile nav a:first-child { flex-basis: 100%; overflow-wrap: anywhere; }
+  .profile nav a:last-child { flex-basis: 100%; overflow-wrap: anywhere; }
   .news-row { grid-template-columns: 1fr; margin: 13px 0; }
   .news-row time { margin-bottom: 2px; }
   .project-heading, .entry-heading { display: block; }

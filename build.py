@@ -108,24 +108,16 @@ def build():
     copy2(ROOT / "assets/style.css", DIST / "assets/style.css")
     copy2(ROOT / "assets" / CV_NAME, DIST / "assets" / CV_NAME)
     copy2(ROOT / "assets/aviral-portrait.webp", DIST / "assets/aviral-portrait.webp")
-    blog_assets = ROOT / "assets/blog"
-    if blog_assets.exists():
-        (DIST / "assets/blog").mkdir(parents=True, exist_ok=True)
-        for asset in blog_assets.iterdir():
-            if asset.is_file() and asset.suffix.lower() in {".pdf", ".zip"}:
-                copy2(asset, DIST / "assets/blog" / asset.name)
-    write("index.html", home())
-    write("research/index.html", research_index())
-    for project in PROJECTS:
-        write(f"research/{project['slug']}/index.html", research_detail(project))
-    write("blog/index.html", blog_index(posts))
-    for post in posts:
-        write(f"blog/{post['slug']}/index.html", blog_detail(post))
-    write("cv/index.html", cv_page())
-    print(f"Built {len(PROJECTS)} research pages and {len(posts)} blog posts in {DIST}")
+    notes = ROOT / "assets/notes"
+    (DIST / "assets/notes").mkdir(parents=True)
+    for file in notes.iterdir():
+        if file.is_file() and file.suffix.lower() in {".pdf", ".zip"}:
+            copy2(file, DIST / "assets/notes" / file.name)
+    write("index.html", home(posts))
+    print(f"Built one page with {len(PROJECTS)} research projects, {len(posts)} blog posts, and 5 notes in {DIST}")
 
 
-from simple_layout import home, research_index, research_detail, blog_index, blog_detail, cv_page
+from simple_layout import home
 
 
 if __name__ == "__main__":

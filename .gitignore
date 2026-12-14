@@ -1,9 +1,6 @@
+.DS_Store
 __pycache__/
 *.pyc
-.sites-runtime/
-.openai/
-.sites-checkout/
-
-.DS_Store
-/aviral-photo-update.zip
-/aviral-photo-update/
+dist/
+aviral-photo-update/
+aviral-photo-update.zip
