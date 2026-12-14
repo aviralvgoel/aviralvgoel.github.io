@@ -32,7 +32,6 @@ def header():
     links = [
         ("Home", "#top"),
         ("Research", "#research"),
-        # ("Blog", "#blog"),
         ("Notes", "#notes"),
         ("CV", "#cv"),
     ]
@@ -51,7 +50,7 @@ def page(body):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
       <meta name="viewport" content="width=device-width, initial-scale=1">
       <meta name="theme-color" content="#ffffff">
-      <meta name="description" content="Aviral Vishesh Goel — research, writing, notes, experience, and CV.">
+      <meta name="description" content="Aviral Vishesh Goel — research, notes, experience, and CV.">
       <title>Aviral Vishesh Goel</title>
       <link rel="icon" type="image/svg+xml" href="{favicon()}">
       <link rel="stylesheet" href="/assets/style.css"></head><body>
@@ -94,7 +93,6 @@ def home(posts):
     ])
     learning = "".join(project_card(project) for project in PROJECTS[:2])
     systems = "".join(project_card(project) for project in PROJECTS[2:])
-    # writing = "".join(blog_post(post) for post in posts) if posts else '<p class="muted">Posts coming soon.</p>'
     materials = "".join(material_item(*item) for item in MATERIALS)
     body = f'''{bio}
       <section>{section_title('News', 'news')}<div class="news-list">{news}</div></section>
