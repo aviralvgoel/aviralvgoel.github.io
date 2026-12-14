@@ -85,7 +85,7 @@ def material_item(title, description, filename):
 
 
 def home(posts):
-    bio = '''<p class="bio">I am a dual-degree student in Electrical Engineering at <strong>IIT Bombay</strong>, with minors in Computer Science and AI & Data Science. My research with <a href="https://sites.google.com/view/sharayu-homepage/home">Prof. Sharayu Moharir</a> and <a href="https://sites.google.com/view/pranay-sharma">Prof. Pranay Sharma</a> focuses on federated and online learning under delayed feedback. I am interested in when multiple clients improve learning despite communication delays and heterogeneous data. Previously, I worked on chip performance at <strong>Qualcomm</strong> and optical neuromorphic hardware at <strong>TU Braunschweig</strong>.</p>'''
+    bio = '''<p class="bio">I am a dual-degree student(B.Tech + M.Tech) in Electrical Engineering at <strong>IIT Bombay</strong>, with minors in Computer Science and AI & Data Science. My research with <a href="https://sites.google.com/view/sharayu-homepage/home">Prof. Sharayu Moharir</a> and <a href="https://sites.google.com/view/pranay-sharma">Prof. Pranay Sharma</a> focuses on federated and online learning under delayed feedback. I am interested in when multiple clients improve learning despite communication delays and heterogeneous data. Previously, I worked on chip performance at <strong>Qualcomm</strong> and optical neuromorphic hardware at <strong>TU Braunschweig</strong>.</p>'''
     news = "".join([
         news_row("Summer 2026", "Returned to <strong>Qualcomm</strong> for post-silicon performance analysis, matrix acceleration, and sparse ARMv9 SME workloads."),
         news_row("2025–present", "Researching <strong>federated online learning with delays</strong> with Prof. Sharayu Moharir and Prof. Pranay Sharma at IIT Bombay."),
@@ -114,7 +114,9 @@ def home(posts):
         <ul class="material-list">{materials}</ul></section>
       <section>{section_title('Education', 'education')}
         <div class="entry-heading"><h3>Indian Institute of Technology Bombay</h3><span>Expected May 2027</span></div>
-        <p>B.Tech + M.Tech in Electrical Engineering; dual minors in Computer Science and AI & Data Science.</p></section>
+        <p>B.Tech + M.Tech in Electrical Engineering</p>
+        <p>Dual minors in Computer Science and AI & Data Science.</p>
+        <p>Grade: 9.07/10</p></section>
       <section>{section_title('CV', 'cv')}
         <p>Education, research, projects, teaching, and experience.</p>
         <p><a href="/assets/{CV_NAME}" target="_blank" rel="noopener noreferrer">View CV (PDF)</a> · <a href="/assets/{CV_NAME}" download>Download CV</a></p></section>'''
