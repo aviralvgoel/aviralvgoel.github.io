@@ -88,7 +88,7 @@ focuses on federated and online learning under delayed feedback. I am interested
         <div class="experience-item"><div class="entry-heading"><h3>Qualcomm</h3><span>Summers 2025 & 2026</span></div>
         <p class="entry-subtitle">Interim Engineering Intern · CPUSS performance and power</p>
         <p>Benchmarked ARM SoCs and a custom matrix accelerator, studied sparse computation on ARMv9 SME, and automated performance characterization. Earlier work included post-silicon validation, power analysis, and benchmark reporting.</p></div></section>
-      <section>{section_title('Teaching')}
+      <section>{section_title('Teaching (Teaching Assistant)')}
         <div class="plain-row"><strong>EE601 · Statistical Signal Processing</strong><span>Fall 2026</span></div>
         <div class="plain-row"><strong>EE229 · Signal Processing</strong><span>Fall 2025</span></div>
         <div class="plain-row"><strong>MA105 · Calculus</strong><span>Fall 2023</span></div></section>
