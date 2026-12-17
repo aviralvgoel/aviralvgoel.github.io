@@ -53,7 +53,8 @@ def page(body):
       <meta name="description" content="Aviral Vishesh Goel — research, notes, experience, and CV.">
       <title>Aviral Vishesh Goel</title>
       <link rel="icon" type="image/svg+xml" href="{favicon()}">
-      <link rel="stylesheet" href="/assets/style.css"></head><body>
+      <link rel="stylesheet" href="/assets/style.css">
+      <script defer src="/assets/traffic.js"></script></head><body>
       <div class="site-wrap" id="top">{header()}<main id="main">{body}</main>
       <footer>Aviral Vishesh Goel · <a href="mailto:{EMAIL}">{EMAIL}</a></footer></div>
       </body></html>'''

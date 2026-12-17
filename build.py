@@ -106,6 +106,7 @@ def build():
         rmtree(DIST)
     (DIST / "assets").mkdir(parents=True)
     copy2(ROOT / "assets/style.css", DIST / "assets/style.css")
+    copy2(ROOT / "assets/traffic.js", DIST / "assets/traffic.js")
     copy2(ROOT / "assets" / CV_NAME, DIST / "assets" / CV_NAME)
     copy2(ROOT / "assets/aviral-portrait.webp", DIST / "assets/aviral-portrait.webp")
     notes = ROOT / "assets/notes"
